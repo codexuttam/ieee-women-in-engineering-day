@@ -100,7 +100,7 @@ export default function Home() {
               </p>
               
               <button 
-                onClick={() => handleSelection("student", "https://YOUR-STUDENT-GOOGLE-FORM-LINK")}
+                onClick={() => handleSelection("student", "https://docs.google.com/forms/d/e/1FAIpQLSccPOC6-wT8Q4Tv2vIcE-Rpk-T3r_0BzhTLC-XeHTUf9k5Ykw/viewform")}
                 disabled={loadingRole !== null}
                 className="ripple w-full py-3.5 px-6 bg-white text-black hover:bg-slate-200 disabled:bg-white/50 disabled:text-black/50 rounded-full font-bold transition-all duration-300 flex items-center justify-center gap-2.5 focus:outline-none focus:ring-4 focus:ring-white/20 cursor-pointer shadow-[0_0_20px_rgba(255,255,255,0.1)] hover:shadow-[0_0_30px_rgba(255,255,255,0.2)]"
               >
@@ -126,7 +126,7 @@ export default function Home() {
               </p>
               
               <button 
-                onClick={() => handleSelection("professor", "https://YOUR-PROFESSOR-GOOGLE-FORM-LINK")}
+                onClick={() => handleSelection("professor", "https://docs.google.com/forms/d/e/1FAIpQLSdSIkifj8G75dgIZGoyHbD7LviaRchhmt3ncYEGwi1nefwZeg/viewform")}
                 disabled={loadingRole !== null}
                 className="ripple w-full py-3.5 px-6 bg-white/10 text-white hover:bg-white/20 border border-white/10 disabled:bg-white/5 disabled:text-white/50 rounded-full font-bold transition-all duration-300 flex items-center justify-center gap-2.5 focus:outline-none focus:ring-4 focus:ring-white/10 cursor-pointer backdrop-blur-sm"
               >
